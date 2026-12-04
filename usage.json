@@ -1,1 +1,13 @@
-ewogICJwbGFuIjogIueEoeaWmeODl+ODqeODsyIsCiAgInBlcmNlbnQiOiAzMywKICAiZnJhY3Rpb24iOiAiMTAw5YiG44GuMzMiLAogICJ3ZWVrbHlUb3RhbCI6ICIx5YSEIiwKICAid2Vla2x5VXNlZCI6ICIzMzAw5LiHIiwKICAiYWRkaXRpb25hbFBlcmNlbnQiOiAwLAogICJhZGRpdGlvbmFsVG90YWwiOiAiMjDlhIQiLAogICJhZGRpdGlvbmFsVXNlZCI6ICIw5YSEIiwKICAiYWRkaXRpb25hbExlZnQiOiAiMjDlhIQiLAogICJyZXNldCI6ICIxMuaciDfml6UgMjE6MzYiLAogICJ1cGRhdGVkQXQiOiAiMjAyNi8xMi8wNCAxMjowNiIKfQo=
+{
+  "plan": "無料プラン",
+  "percent": 33,
+  "fraction": "100分の33",
+  "weeklyTotal": "1億",
+  "weeklyUsed": "3300万",
+  "additionalPercent": 0,
+  "additionalTotal": "20億",
+  "additionalUsed": "0億",
+  "additionalLeft": "20億",
+  "reset": "12月7日 21:36",
+  "updatedAt": "2026/12/04 12:47"
+}
