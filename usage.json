@@ -1,13 +1,13 @@
 {
   "plan": "無料プラン",
-  "percent": 0,
-  "fraction": "100分の0",
+  "percent": 1,
+  "fraction": "100分の1",
   "weeklyTotal": "1億",
-  "weeklyUsed": "0万",
+  "weeklyUsed": "100万",
   "additionalPercent": 0,
   "additionalTotal": "60億",
   "additionalUsed": "0億",
   "additionalLeft": "60億",
   "reset": "12月21日 22:38",
-  "updatedAt": "2026/12/14 22:38"
+  "updatedAt": "2026/12/16 08:22"
 }
